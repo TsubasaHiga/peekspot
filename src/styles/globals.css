@@ -1,0 +1,43 @@
+@import "./base.css";
+
+body {
+  width: 320px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.spot:hover .spot-ring {
+  fill: rgba(255, 181, 112, 0.3);
+  stroke: #ffb570;
+  stroke-dasharray: none;
+}
+
+.dial-fade {
+  mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+}
+
+/* The range is transparent, so show the outline on its frame */
+.dial:has(:focus-visible) {
+  outline: 2px solid #ffb570;
+  outline-offset: -2px;
+}
+
+.thumb-playing {
+  transform-origin: 144px 81px;
+  animation: pan 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes pan {
+  from {
+    transform: scale(1.12) translateX(-10px);
+  }
+  to {
+    transform: scale(1.12) translateX(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thumb-playing {
+    animation: none;
+  }
+}

@@ -1,0 +1,35 @@
+# AI / Claude Code (personal settings)
+.mcp.json
+.serena/
+.claude/settings.local.json
+
+# Dependencies / caches
+node_modules/
+*.tsbuildinfo
+coverage
+.cache
+.parcel-cache
+*.log
+
+# dotenv
+.env
+.env.*
+!.env.example
+
+# Plasmo
+.plasmo
+build
+keys.json
+dist-releases
+
+# Private key for signing profiles. Never commit it
+.keys/
+
+# Created by Finder
+.DS_Store
+e2e/out/
+
+# Local development notes
+/docs/
+/CLAUDE.md
+/.claude/skills/

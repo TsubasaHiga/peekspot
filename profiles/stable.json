@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-25.3",
+  "selectors": {
+    "thumbnail": ["yt-thumbnail-view-model", "ytd-thumbnail"],
+    "hoverRoot": [
+      "yt-lockup-view-model",
+      "ytd-video-renderer",
+      "ytd-rich-grid-media",
+      "ytd-grid-video-renderer",
+      "ytd-compact-video-renderer",
+      "ytd-playlist-video-renderer",
+      "ytd-playlist-panel-video-renderer",
+      "ytm-shorts-lockup-view-model"
+    ],
+    "preview": [
+      "ytd-video-preview",
+      "#video-preview",
+      "animated-thumbnail-overlay-view-model",
+      "ytd-moving-thumbnail-renderer"
+    ],
+    "previewOptional": [
+      "ytd-browse[page-subtype='channels']",
+      "ytd-browse[page-subtype='playlist']",
+      "ytd-browse[page-subtype='news']",
+      "ytd-watch-flexy"
+    ],
+    "hiddenUntilTriggered": [
+      "animated-thumbnail-overlay-view-model",
+      "ytd-moving-thumbnail-renderer"
+    ],
+    "exclude": [
+      "ytm-shorts-lockup-view-model:not(ytd-search *):not(ytd-browse[page-subtype='home'] *):not(ytd-browse[page-subtype='subscriptions'] *)",
+      "ytm-shorts-lockup-view-model-v2:not(ytd-search *):not(ytd-browse[page-subtype='home'] *):not(ytd-browse[page-subtype='subscriptions'] *)",
+      "ytd-reel-item-renderer",
+      "ytd-player",
+      "#movie-player"
+    ]
+  },
+  "events": {
+    "block": ["pointerover", "pointerenter", "mouseover", "mouseenter", "pointermove", "mousemove"],
+    "synthesize": [
+      "pointerover",
+      "pointerenter",
+      "mouseover",
+      "mouseenter",
+      "pointermove",
+      "mousemove"
+    ]
+  },
+  "controls": {
+    "mouseover": ["div.ytLockupViewModelHost"],
+    "mouseenter": ["ytd-video-renderer", "ytd-rich-grid-media", "ytd-grid-video-renderer"]
+  },
+  "strategy": "synthetic",
+  "timings": {
+    "selfCheckTimeoutMs": 3000,
+    "failureThreshold": 3,
+    "scrollMoveThresholdPx": 4
+  },
+  "excludePaths": ["/shorts/"],
+  "notice": null
+}

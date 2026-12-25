@@ -1,0 +1,19 @@
+name: Share settings
+description: Share detection settings that fixed previews for you
+labels: ["shared-settings"]
+body:
+  - type: textarea
+    id: fixes
+    attributes:
+      label: What does this change fix?
+      description: For example, which YouTube page it was and what happened before the change.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings you changed
+      description: If this is empty, use "Copy changes" in the extension and paste the result here.
+      render: json
+    validations:
+      required: true

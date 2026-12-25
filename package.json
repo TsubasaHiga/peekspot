@@ -1,0 +1,85 @@
+{
+  "name": "peekspot",
+  "displayName": "PeekSpot – Set the Spot & Delay to Peek at Previews for YouTube™",
+  "version": "0.1.0",
+  "description": "Play YouTube hover previews only when you rest on a small spot of the thumbnail",
+  "author": "TsubasaHiga",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "browserslist": [
+    "chrome >= 120"
+  ],
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "pnpm test && plasmo build && node scripts/finishBuild.mjs",
+    "package": "pnpm build && playwright test && plasmo package && pnpm verify:dist",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test --project=chromium --project=chrome --project=edge --project=brave",
+    "test:youtube": "playwright test --project=youtube",
+    "prepare": "lefthook install",
+    "verify:dist": "node scripts/verifyDist.mjs",
+    "profile:sign": "node scripts/signProfile.mjs",
+    "profile:keygen": "node scripts/genProfileKey.mjs"
+  },
+  "dependencies": {
+    "plasmo": "^0.90.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.14",
+    "@parcel/optimizer-terser": "2.9.3",
+    "@plasmohq/parcel-config": "^0.42.0",
+    "@plasmohq/parcel-optimizer-encapsulate": "0.0.8",
+    "@plasmohq/parcel-optimizer-es": "0.4.2",
+    "@playwright/test": "1.66.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/chrome": "^0.3.0",
+    "@types/node": "^22.20.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^30.0.1",
+    "lefthook": "^2.1.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.1"
+  },
+  "manifest": {
+    "name": "__MSG_ext_name__",
+    "short_name": "__MSG_ext_short_name__",
+    "description": "__MSG_ext_description__",
+    "default_locale": "en",
+    "minimum_chrome_version": "120",
+    "permissions": [
+      "storage"
+    ],
+    "host_permissions": [
+      "https://www.youtube.com/*"
+    ]
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "@swc/core",
+      "esbuild",
+      "lefthook",
+      "lmdb",
+      "msgpackr-extract",
+      "sharp"
+    ],
+    "overrides": {
+      "msgpackr": ">=1.10.1",
+      "browserslist": ">=4.28.7",
+      "sharp": ">=0.35.4",
+      "fflate": ">=0.8.3",
+      "esbuild": ">=0.25.0"
+    }
+  }
+}

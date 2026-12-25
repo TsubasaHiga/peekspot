@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  background: #121319;
+  color: #f3f1ee;
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+a {
+  color: #ffb570;
+}
+
+:focus-visible {
+  outline: 2px solid #ffb570;
+  outline-offset: 2px;
+}
+
+/* The background alone shows the selection, so keep it in high contrast mode */
+[role="switch"],
+[aria-pressed] {
+  forced-color-adjust: none;
+}
+
+/* !important is needed because the background is set in an inline style */
+.pressable:hover {
+  background: #383a46 !important;
+}
+
+/* Rows inside a rounded frame would have their outer outline cut off */
+.pressable:focus-visible {
+  outline-offset: -2px;
+}

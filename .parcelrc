@@ -1,0 +1,10 @@
+{
+  "extends": "@plasmohq/parcel-config",
+  "optimizers": {
+    "*.{js,mjs,cjs}": [
+      "@plasmohq/parcel-optimizer-encapsulate",
+      "@plasmohq/parcel-optimizer-es",
+      "@parcel/optimizer-terser"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Check only. Never use --write / stage_fixed (unstaged hunks would slip into the commit)
+pre-commit:
+  commands: &gate
+    lint:
+      priority: 1
+      run: pnpm lint
+    typecheck:
+      priority: 2
+      run: pnpm typecheck
+    test:
+      priority: 3
+      run: pnpm test
+pre-push:
+  commands: *gate

@@ -1,0 +1,253 @@
+{
+  "ext_name": {
+    "message": "PeekSpot – Set the Spot & Delay to Peek at Previews for YouTube™"
+  },
+  "ext_short_name": {
+    "message": "PeekSpot"
+  },
+  "ext_description": {
+    "message": "Rest on a small circle to peek at a YouTube video. Choose the spot and delay, and stop hover previews from playing by accident."
+  },
+  "popup_enabled": {
+    "message": "Enabled"
+  },
+  "popup_dwell": {
+    "message": "Hover time"
+  },
+  "popup_dwell_value": {
+    "message": "$P1$ seconds",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popup_position": {
+    "message": "Position"
+  },
+  "popup_position_hint": {
+    "message": "Click a ring to move it"
+  },
+  "pos_top_left": {
+    "message": "Top left"
+  },
+  "pos_top_right": {
+    "message": "Top right"
+  },
+  "pos_center": {
+    "message": "Center"
+  },
+  "pos_bottom_left": {
+    "message": "Bottom left"
+  },
+  "pos_bottom_right": {
+    "message": "Bottom right"
+  },
+  "thumb_idle": {
+    "message": "Video thumbnail"
+  },
+  "thumb_dwell": {
+    "message": "Hold still…"
+  },
+  "thumb_play": {
+    "message": "Preview playing"
+  },
+  "preset_group": {
+    "message": "Presets"
+  },
+  "preset_faster": {
+    "message": "Faster"
+  },
+  "preset_recommended": {
+    "message": "Recommended"
+  },
+  "preset_slower": {
+    "message": "Slower"
+  },
+  "popup_more": {
+    "message": "More settings"
+  },
+  "popup_back": {
+    "message": "Back"
+  },
+  "popup_size": {
+    "message": "Circle size"
+  },
+  "size_small": {
+    "message": "Small"
+  },
+  "size_medium": {
+    "message": "Medium"
+  },
+  "size_large": {
+    "message": "Large"
+  },
+  "popup_marker": {
+    "message": "Show the circle on YouTube"
+  },
+  "popup_scroll": {
+    "message": "Don’t play right after scrolling"
+  },
+  "popup_reset": {
+    "message": "Reset to defaults"
+  },
+  "popup_customize": {
+    "message": "Customize detection"
+  },
+  "popup_whats_new": {
+    "message": "What’s new"
+  },
+  "popup_developer": {
+    "message": "Made by Higa Tsubasa"
+  },
+  "popup_help": {
+    "message": "Not working?"
+  },
+  "updated_title": {
+    "message": "PeekSpot was updated. Reload this YouTube tab to use it."
+  },
+  "updated_text": {
+    "message": "Updated."
+  },
+  "updated_link": {
+    "message": "See what’s new"
+  },
+  "updated_reload": {
+    "message": "Reload this tab to use it."
+  },
+  "reload_text": {
+    "message": "Reload this YouTube tab to use PeekSpot here."
+  },
+  "reload_button": {
+    "message": "Reload"
+  },
+  "broken_title": {
+    "message": "Couldn’t play the preview"
+  },
+  "broken_text": {
+    "message": "YouTube may have changed, or Inline playback may be off in YouTube’s settings. For now, previews work the standard YouTube way."
+  },
+  "broken_retry": {
+    "message": "Try again"
+  },
+  "help_text": {
+    "message": "Reload the YouTube page. If that doesn’t help, copy the report details and report the problem on GitHub."
+  },
+  "help_back": {
+    "message": "Back to settings"
+  },
+  "copy_report": {
+    "message": "Copy report details"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copy_failed": {
+    "message": "Couldn’t copy"
+  },
+  "notice_more": {
+    "message": "Details"
+  },
+  "options_title": {
+    "message": "Customize detection"
+  },
+  "options_lead": {
+    "message": "Choose which parts of YouTube the extension responds to. Edit the current settings, or paste settings someone shared with you."
+  },
+  "options_label": {
+    "message": "Current settings"
+  },
+  "options_overridden": {
+    "message": "The default settings have been updated for: $P1$. Reset to default to use the update.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "options_save": {
+    "message": "Save"
+  },
+  "options_reset": {
+    "message": "Reset to default"
+  },
+  "options_copy": {
+    "message": "Copy changes"
+  },
+  "options_active": {
+    "message": "Using your customized settings."
+  },
+  "options_unchanged": {
+    "message": "No changes to save."
+  },
+  "options_parse_error": {
+    "message": "Couldn’t read the settings. Check for a missing comma or bracket."
+  },
+  "options_value_error": {
+    "message": "A name or value has the wrong format. Keep the original structure."
+  },
+  "options_saved": {
+    "message": "Saved. Check it on YouTube."
+  },
+  "options_save_failed": {
+    "message": "Couldn’t save. Try again."
+  },
+  "options_was_reset": {
+    "message": "Reset to default."
+  },
+  "options_copied": {
+    "message": "Copied."
+  },
+  "options_copy_failed": {
+    "message": "Couldn’t copy."
+  },
+  "share_title": {
+    "message": "Did your change help? Share it"
+  },
+  "share_text": {
+    "message": "If it works for other people too, it can become the default for everyone."
+  },
+  "share_button": {
+    "message": "Share on GitHub"
+  },
+  "share_note": {
+    "message": "Opens a draft on GitHub with only the settings you changed. Nothing is posted until you submit it."
+  },
+  "join_title": {
+    "message": "Help improve $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "join_text": {
+    "message": "YouTube can change at any time. Every report and shared fix helps get previews working again sooner."
+  },
+  "join_browse": {
+    "message": "Browse shared settings"
+  },
+  "join_browse_hint": {
+    "message": "Find a fix someone has already shared, then paste it above."
+  },
+  "join_report": {
+    "message": "Report a problem"
+  },
+  "join_report_hint": {
+    "message": "Tell us what stopped working. You don’t need to know the fix."
+  },
+  "join_contribute": {
+    "message": "Contribute on GitHub"
+  },
+  "join_contribute_hint": {
+    "message": "Read the source code, suggest an idea, or send a pull request."
+  },
+  "opens_new_tab": {
+    "message": "$P1$ (opens in a new tab)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}

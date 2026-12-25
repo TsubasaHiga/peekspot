@@ -1,0 +1,17 @@
+name: Report a problem
+description: Previews stopped working, or something looks wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: For example, which YouTube page you were on and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Report details
+      description: 'In the extension popup, choose "Copy report details" and paste the result here. If you don''t see it, open "More settings", then "Not working?".'
+      render: text
