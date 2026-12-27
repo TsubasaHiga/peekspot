@@ -4,6 +4,8 @@
 
 A Chrome extension that keeps YouTube hover previews from playing by accident. Each thumbnail gets a small circle (top left by default). A preview plays only after you rest on the circle for a moment (0.7 seconds by default). If scrolling leaves a thumbnail under your cursor, nothing happens until you actually move the mouse.
 
+**[Get PeekSpot on the Chrome Web Store](https://chromewebstore.google.com/detail/nefokpejfdfoghlahlikombhmmaknnmp)**
+
 - Works in Chromium-based browsers (`minimum_chrome_version: 120`)
 - Permissions: `storage` and access to `https://www.youtube.com/*`
 - No data collection ([privacy policy](PRIVACY.md))
