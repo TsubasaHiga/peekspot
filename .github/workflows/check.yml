@@ -2,7 +2,7 @@ name: Check
 
 on:
   push:
-    branches: [main]
+    branches: [main, develop]
   pull_request:
   # Notice YouTube changes before the next release does
   schedule:

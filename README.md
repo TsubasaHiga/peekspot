@@ -35,13 +35,17 @@ The Playwright tests load the production build. Run `pnpm exec playwright instal
 
 `pnpm test:youtube` opens search, channel, hashtag, and home pages. On each one, it finds a thumbnail that plays a preview without PeekSpot, then checks that the same thumbnail plays only from the circle with PeekSpot. It also fails if YouTube shows a card type that isn't in the DOM profile.
 
+### Branches
+
+`main` always matches the released version. Work happens on `develop`, so open pull requests against `develop`.
+
 ### Releasing
 
 `pnpm package` stops before it makes a zip if any of these tests fail. They run signed out, so check your own signed-in home and subscriptions pages by hand too.
 
-1. Set `version` in `package.json`, then commit.
+1. On `develop`, set `version` in `package.json`, then commit.
 2. Run `pnpm lint`, `pnpm typecheck`, and `pnpm package`.
-3. Tag that commit as `v<version>` and push the tag.
+3. Merge `develop` into `main` with `git merge --ff-only develop`, tag that commit as `v<version>`, and push both branches and the tag.
 4. Create a GitHub release from the tag, and upload `build/chrome-mv3-prod.zip` to the Chrome Web Store. The listing text and review answers are in `store/listing.md`.
 
 ## How it works

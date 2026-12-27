@@ -7,7 +7,9 @@ export default defineConfig<object, Options>({
   outputDir: "e2e/out",
   forbidOnly: true,
   fullyParallel: true,
-  workers: 6,
+  // GitHub's runners time out while starting six browsers at once
+  workers: process.env.CI ? 2 : 6,
+  timeout: process.env.CI ? 60_000 : 30_000,
   reporter: "list",
   projects: [
     ...Object.keys(BROWSERS).map((target) => ({
